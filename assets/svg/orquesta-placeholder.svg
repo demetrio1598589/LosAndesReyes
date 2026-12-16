@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Ilustración musical de orquesta invitada">
+  <defs>
+    <linearGradient id="bg-orq" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E0F8FF" />
+      <stop offset="55%" stop-color="#FAE2B5" />
+      <stop offset="100%" stop-color="#FFC4E1" />
+    </linearGradient>
+    <linearGradient id="stage-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#003462" />
+      <stop offset="100%" stop-color="#002140" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg-orq)" />
+  <circle cx="110" cy="88" r="52" fill="#00C8FF" opacity="0.22" />
+  <circle cx="495" cy="96" r="64" fill="#FFD000" opacity="0.28" />
+  <circle cx="300" cy="180" r="115" fill="#FFFFFF" opacity="0.45" />
+  <!-- Escenario -->
+  <path d="M60 318 Q300 286 540 318 L540 400 L60 400 Z" fill="url(#stage-grad)" />
+  <ellipse cx="300" cy="316" rx="220" ry="18" fill="#00C8FF" opacity="0.25" />
+  <!-- Luces de festival -->
+  <polygon points="170,0 240,295 110,295" fill="#00C8FF" opacity="0.16" />
+  <polygon points="430,0 490,295 360,295" fill="#FF287A" opacity="0.14" />
+  <!-- Notas musicales centrales -->
+  <g transform="translate(245 125)">
+    <rect x="26" y="14" width="12" height="112" rx="6" fill="#003462" />
+    <rect x="86" y="4" width="12" height="106" rx="6" fill="#003462" />
+    <path d="M26 14 L98 4 L98 28 L26 38 Z" fill="#FF287A" />
+    <ellipse cx="18" cy="128" rx="22" ry="16" transform="rotate(-18 18 128)" fill="#003462" />
+    <ellipse cx="78" cy="112" rx="22" ry="16" transform="rotate(-18 78 112)" fill="#003462" />
+  </g>
+  <!-- Destellos festivos -->
+  <path d="M148 164 L154 180 L170 186 L154 192 L148 208 L142 192 L126 186 L142 180 Z" fill="#FFD000" />
+  <path d="M454 152 L459 164 L471 169 L459 174 L454 186 L449 174 L437 169 L449 164 Z" fill="#FF287A" />
+  <circle cx="195" cy="105" r="7" fill="#009C00" />
+  <circle cx="408" cy="222" r="8" fill="#00C8FF" />
+</svg>

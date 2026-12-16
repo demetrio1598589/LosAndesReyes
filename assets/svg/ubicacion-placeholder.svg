@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-label="Ilustración referencial de ubicación en Puno, Perú">
+  <defs>
+    <linearGradient id="sky-puno" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00C8FF" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#E0F8FF" />
+      <stop offset="100%" stop-color="#FAE2B5" />
+    </linearGradient>
+    <linearGradient id="mount-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#003462" />
+      <stop offset="100%" stop-color="#0A4F8A" />
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="24" fill="url(#sky-puno)" />
+  <!-- Sol / Estrella de guía -->
+  <circle cx="565" cy="105" r="46" fill="#FFD000" opacity="0.88" />
+  <circle cx="565" cy="105" r="66" fill="#FFD000" opacity="0.22" />
+  <!-- Montañas de Los Andes -->
+  <path d="M0 325 L155 185 L285 280 L435 160 L585 270 L720 195 L720 480 L0 480 Z" fill="url(#mount-grad)" opacity="0.24" />
+  <path d="M0 355 L195 235 L335 315 L495 215 L720 330 L720 480 L0 480 Z" fill="#003462" opacity="0.18" />
+  <!-- Lago / explanada -->
+  <path d="M0 360 Q360 330 720 360 L720 480 L0 480 Z" fill="#00C8FF" opacity="0.26" />
+  <!-- Pabellón festivo -->
+  <g transform="translate(215 215)">
+    <rect x="25" y="65" width="240" height="115" rx="14" fill="#FFFFFF" stroke="#003462" stroke-width="4" />
+    <path d="M10 72 L145 14 L280 72 Z" fill="#FF287A" />
+    <rect x="115" y="106" width="60" height="74" rx="8" fill="#003462" />
+    <rect x="48" y="96" width="44" height="36" rx="6" fill="#00C8FF" opacity="0.45" />
+    <rect x="198" y="96" width="44" height="36" rx="6" fill="#00C8FF" opacity="0.45" />
+  </g>
+  <!-- Pin de ubicación -->
+  <g transform="translate(360 112)">
+    <path d="M0 -42 C24 -42 42 -24 42 0 C42 29 0 68 0 68 C0 68 -42 29 -42 0 C-42 -24 -24 -42 0 -42 Z" fill="#FF287A" />
+    <circle cx="0" cy="-2" r="16" fill="#FFFFFF" />
+    <circle cx="0" cy="-2" r="7" fill="#003462" />
+  </g>
+  <!-- Etiqueta inferior -->
+  <rect x="220" y="408" width="280" height="38" rx="19" fill="#003462" />
+  <text x="360" y="432" text-anchor="middle" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="14" font-weight="600">Puno, Perú • Ubicación por confirmar</text>
+</svg>

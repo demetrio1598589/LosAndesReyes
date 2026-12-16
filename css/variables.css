@@ -1,0 +1,78 @@
+/* ==========================================================================
+   VARIABLES GLOBALES DE DISEÑO — BAJADA DE REYES (LOS ANDES, PUNO - PERÚ)
+   Basado estrictamente en DESIGN.md
+   ========================================================================== */
+
+:root {
+  /* Colores principales */
+  --color-celeste: #00C8FF;
+  --color-celeste-claro: #E0F8FF;
+  --color-celeste-suave: #B8F0FF;
+  --color-celeste-profundo: #009FD4;
+  --color-azul-oscuro: #003462;
+  --color-azul-oscuro-hover: #002547;
+
+  /* Colores complementarios */
+  --color-rosado: #FF287A;
+  --color-rosado-hover: #E01664;
+  --color-amarillo: #FFD000;
+  --color-amarillo-suave: #FFF4B8;
+  --color-verde: #009C00;
+
+  /* Colores pastel */
+  --color-rosa-pastel: #FFC4E1;
+  --color-beige: #FAE2B5;
+  --color-verde-pastel: #D7E6CE;
+
+  /* Neutrales y superficies */
+  --color-blanco: #FFFFFF;
+  --color-superficie: #F7FCFF;
+  --color-texto: #132C47;
+  --color-texto-suave: #456280;
+  --color-borde: rgba(0, 52, 98, 0.12);
+
+  /* Tipografía (Google Fonts: Fredoka + Poppins) */
+  --font-titulos: 'Fredoka', 'Baloo 2', system-ui, -apple-system, sans-serif;
+  --font-textos: 'Poppins', 'Nunito Sans', system-ui, -apple-system, sans-serif;
+
+  /* Escala tipográfica fluida */
+  --fs-h1: clamp(2.1rem, 4.5vw, 3.6rem);
+  --fs-h2: clamp(1.75rem, 3.2vw, 2.65rem);
+  --fs-h3: clamp(1.2rem, 2vw, 1.5rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  /* Espaciado */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 5.5rem;
+
+  /* Contenedor */
+  --container-max: 1200px;
+  --navbar-height: 76px;
+
+  /* Bordes y radios (tarjetas entre 14 y 22 px según DESIGN.md) */
+  --radius-sm: 10px;
+  --radius-card: 18px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  /* Sombras suaves */
+  --shadow-sm: 0 4px 14px rgba(0, 52, 98, 0.07);
+  --shadow-md: 0 10px 28px rgba(0, 52, 98, 0.11);
+  --shadow-lg: 0 18px 44px rgba(0, 52, 98, 0.16);
+  --shadow-btn-rosado: 0 8px 20px rgba(255, 40, 122, 0.28);
+
+  /* Transiciones */
+  --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Capas */
+  --z-navbar: 1000;
+  --z-overlay: 1100;
+  --z-toast: 1200;
+}
