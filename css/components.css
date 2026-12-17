@@ -403,17 +403,24 @@
   aspect-ratio: 16 / 10;
   overflow: hidden;
   background-color: var(--color-celeste-claro);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .orquesta-img {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  transition: transform var(--transition-base);
+  /* La imagen siempre se muestra completa; si el fondo es uniforme
+     el contenedor hereda su color para que no se noten franjas. */
+  object-fit: contain;
+  object-position: center;
+  transition: filter var(--transition-base);
 }
 
 .orquesta-card:hover .orquesta-img {
-  transform: scale(1.04);
+  filter: brightness(1.03);
 }
 
 .orquesta-badge {
