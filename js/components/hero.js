@@ -16,7 +16,7 @@ function createHeroSvgIllustration() {
       viewBox="0 0 640 540"
       xmlns="http://www.w3.org/2000/svg"
       role="img"
-      aria-label="Ilustración festiva de los Reyes Magos con montañas nevadas, estrellas, corona y regalos"
+      aria-label="Ilustración festiva de los Reyes Magos con montañas nevadas, estrellas, destellos y regalos"
     >
       <defs>
         <radialGradient id="heroGlowGrad" cx="50%" cy="46%" r="50%">
@@ -55,21 +55,21 @@ function createHeroSvgIllustration() {
 
       <!-- 2 Montañas nevadas al fondo (Los Andes) -->
       <g id="montanas-nevadas" class="svg-enter-mountains">
-        <!-- Montaña nevada izquierda -->
+        <!-- Montaña nevada izquierda (escalada 1.22x sobre su base) -->
         <g id="montana-izquierda">
-          <path class="svg-mountain-fill" d="M18 422 L148 206 L296 422 Z" fill="url(#mountainLeftGrad)" />
-          <path class="svg-mountain-shade" d="M148 206 L296 422 L190 422 Z" fill="#003462" opacity="0.22" />
-          <path class="svg-mountain-snow" d="M148 206 L104 279 L126 293 L148 273 L169 294 L194 279 Z" fill="#FFFFFF" />
-          <path class="svg-mountain-snow" d="M148 206 L169 294 L194 279 Z" fill="#D5F4FF" opacity="0.7" />
-          <path class="svg-mountain-outline" d="M18 422 L148 206 L296 422" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+          <path class="svg-mountain-fill" d="M-13 422 L146 158 L327 422 Z" fill="url(#mountainLeftGrad)" />
+          <path class="svg-mountain-shade" d="M146 158 L327 422 L197 422 Z" fill="#003462" opacity="0.22" />
+          <path class="svg-mountain-snow" d="M146 158 L92 248 L119 265 L146 240 L172 266 L202 248 Z" fill="#FFFFFF" />
+          <path class="svg-mountain-snow" d="M146 158 L172 266 L202 248 Z" fill="#D5F4FF" opacity="0.7" />
+          <path class="svg-mountain-outline" d="M-13 422 L146 158 L327 422" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
         </g>
-        <!-- Montaña nevada derecha -->
+        <!-- Montaña nevada derecha (escalada 1.28x sobre su base) -->
         <g id="montana-derecha">
-          <path class="svg-mountain-fill" d="M336 422 L488 188 L624 422 Z" fill="url(#mountainRightGrad)" />
-          <path class="svg-mountain-shade" d="M488 188 L624 422 L522 422 Z" fill="#002344" opacity="0.24" />
-          <path class="svg-mountain-snow" d="M488 188 L442 262 L466 277 L488 256 L512 278 L535 262 Z" fill="#FFFFFF" />
-          <path class="svg-mountain-snow" d="M488 188 L512 278 L535 262 Z" fill="#D5F4FF" opacity="0.7" />
-          <path class="svg-mountain-outline" d="M336 422 L488 188 L624 422" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
+          <path class="svg-mountain-fill" d="M296 422 L490 122 L664 422 Z" fill="url(#mountainRightGrad)" />
+          <path class="svg-mountain-shade" d="M490 122 L664 422 L534 422 Z" fill="#002344" opacity="0.24" />
+          <path class="svg-mountain-snow" d="M490 122 L431 217 L462 236 L490 210 L521 238 L550 217 Z" fill="#FFFFFF" />
+          <path class="svg-mountain-snow" d="M490 122 L521 238 L550 217 Z" fill="#D5F4FF" opacity="0.7" />
+          <path class="svg-mountain-outline" d="M296 422 L490 122 L664 422" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.75" />
         </g>
       </g>
 
@@ -161,10 +161,11 @@ function createHeroSvgIllustration() {
           <circle cx="453" cy="212" r="3" fill="#FFFFFF" />
           <circle cx="471" cy="212" r="3" fill="#FFFFFF" />
           <path d="M453 226 Q462 234 471 226" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
-          <!-- Turbante / Corona -->
-          <ellipse cx="462" cy="192" rx="31" ry="14" fill="#FFFFFF" stroke="#003462" stroke-width="2" />
-          <path d="M444 188 L462 165 L480 188 Z" fill="#FFD000" />
-          <circle cx="462" cy="182" r="5" fill="#FF287A" />
+          <!-- Turbante y corona -->
+          <ellipse cx="462" cy="192" rx="30" ry="13" fill="#FFFFFF" stroke="#003462" stroke-width="2" />
+          <path d="M433 194 Q462 204 491 194" fill="none" stroke="#FF287A" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M438 186 L446 164 L455 176 L462 158 L469 176 L478 164 L486 186 Z" fill="#FFD000" stroke="#003462" stroke-width="2" stroke-linejoin="round" />
+          <circle cx="462" cy="177" r="3.5" fill="#FF287A" />
           <!-- Vasija / Incienso -->
           <g id="ofrenda-baltasar" class="svg-gift-subtle">
             <path d="M400 296 L432 296 L424 328 L408 328 Z" fill="#FFC4E1" stroke="#003462" stroke-width="2.5" />
@@ -198,20 +199,13 @@ function createHeroSvgIllustration() {
         </g>
       </g>
 
-      <!-- Corona flotante festiva (aparece tras la llegada) -->
-      <g id="corona-flotante-enter" class="svg-enter-crown">
-        <g id="corona-flotante" class="svg-crown-float">
-          <path
-            d="M170 156 L180 124 L198 142 L212 118 L226 142 L244 124 L254 156 Z"
-            fill="#FFD000"
-            stroke="#003462"
-            stroke-width="3"
-            stroke-linejoin="round"
-          />
-          <rect x="168" y="154" width="88" height="14" rx="7" fill="#FF287A" stroke="#003462" stroke-width="2.5" />
-          <circle cx="212" cy="116" r="5" fill="#00C8FF" />
-          <circle cx="180" cy="122" r="4.5" fill="#FFFFFF" />
-          <circle cx="244" cy="122" r="4.5" fill="#FFFFFF" />
+      <!-- Destellos flotantes festivos (aparecen tras la llegada) -->
+      <g id="destello-hero-enter" class="svg-enter-sparkle">
+        <g id="destello-hero" class="svg-sparkle-float">
+          <path d="M212 114 L220 134 L240 142 L220 150 L212 170 L204 150 L184 142 L204 134 Z" fill="#FFD000" stroke="#003462" stroke-width="2.5" stroke-linejoin="round" />
+          <path d="M172 126 L176 136 L186 140 L176 144 L172 154 L168 144 L158 140 L168 136 Z" fill="#FF287A" />
+          <path d="M248 138 L252 148 L262 152 L252 156 L248 166 L244 156 L234 152 L244 148 Z" fill="#00C8FF" />
+          <circle cx="222" cy="114" r="4" fill="#FFFFFF" />
         </g>
       </g>
 
