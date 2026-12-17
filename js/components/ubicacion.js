@@ -3,9 +3,7 @@
  */
 
 import { EVENTO, TEXTOS } from "../data.js";
-import { configureExternalLink, createEl, createIcon } from "../utils.js";
-
-const FALLBACK_VENUE_IMAGE = "assets/svg/ubicacion-placeholder.svg";
+import { createEl, createIcon } from "../utils.js";
 
 export function renderUbicacion(container) {
   if (!container) return;
@@ -38,19 +36,19 @@ export function renderUbicacion(container) {
   const layout = createEl("div", { className: "ubicacion-grid" });
 
   const mediaCol = createEl("div", { className: "ubicacion-media reveal" });
-  const img = createEl("img", {
-    className: "ubicacion-img",
+  const map = createEl("iframe", {
+    className: "ubicacion-map",
     attrs: {
-      src: EVENTO.imagenLugar || FALLBACK_VENUE_IMAGE,
-      alt: `Ubicación del evento: ${EVENTO.lugar} en ${EVENTO.ciudad}`,
+      src: EVENTO.mapsEmbed,
+      title: `Mapa de ${EVENTO.lugar}`,
+      width: "600",
+      height: "450",
+      style: "border:0;",
+      allowfullscreen: "",
       loading: "lazy"
     }
   });
-  img.addEventListener("error", () => {
-    if (img.src.includes(FALLBACK_VENUE_IMAGE)) return;
-    img.src = FALLBACK_VENUE_IMAGE;
-  });
-  mediaCol.appendChild(img);
+  mediaCol.appendChild(map);
 
   const infoCol = createEl("div", { className: "ubicacion-card reveal" });
 
@@ -96,12 +94,14 @@ export function renderUbicacion(container) {
 
   const mapsBtn = createEl("a", {
     className: "btn btn-primary btn-lg ubicacion-maps-btn",
+    attrs: {
+      href: "llegar.html"
+    },
     children: [
       createIcon("fa-solid fa-map-location-dot"),
       createEl("span", { text: TEXTOS.ubicacion.ctaMaps })
     ]
   });
-  configureExternalLink(mapsBtn, EVENTO.maps);
 
   infoCol.append(placeHeader, detailsList, mapsBtn);
   layout.append(mediaCol, infoCol);

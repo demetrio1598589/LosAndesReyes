@@ -9,6 +9,9 @@ import { createEl, createIcon, scrollToSection } from "../utils.js";
 export function renderNavbar(container) {
   if (!container) return;
 
+  const isDirectionsPage = /llegar\.html$/i.test(window.location.pathname);
+  const homeUrl = isDirectionsPage ? "index.html" : "";
+
   const nav = createEl("nav", {
     className: "navbar container",
     attrs: { "aria-label": "Navegación principal" }
@@ -18,7 +21,7 @@ export function renderNavbar(container) {
   const brandLink = createEl("a", {
     className: "navbar-brand",
     attrs: {
-      href: "#inicio",
+      href: `${homeUrl}#inicio`,
       "aria-label": `${EVENTO.nombre} — ${EVENTO.organizador}, ir al inicio`
     }
   });
@@ -81,7 +84,7 @@ export function renderNavbar(container) {
     const link = createEl("a", {
       className: `navbar-link${index === 0 ? " is-active" : ""}`,
       attrs: {
-        href: `#${item.id}`,
+        href: `${homeUrl}#${item.id}`,
         "data-section": item.id
       },
       children: [
@@ -97,7 +100,7 @@ export function renderNavbar(container) {
   const ctaBtn = createEl("a", {
     className: "btn btn-primary navbar-cta",
     attrs: {
-      href: "#asistencia",
+      href: `${homeUrl}#asistencia`,
       "data-section": "asistencia"
     },
     children: [

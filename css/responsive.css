@@ -57,6 +57,10 @@
     gap: 2.25rem;
   }
 
+  .llegar-grid {
+    grid-template-columns: 1fr;
+  }
+
   .ubicacion-card {
     padding: 2rem;
   }
@@ -184,6 +188,10 @@
 
   .orquestas-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .orquestas-grid--compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .footer-grid {

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Cómo llegar al Local Los Tres Reyes para la Bajada de Reyes organizada por Los Andes." />
+  <title>Cómo llegar — Los Andes</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-cuadrado.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body class="llegar-page">
+  <a class="skip-link" href="#como-llegar">Saltar al contenido principal</a>
+  <header id="navbar-container" class="site-header"></header>
+
+  <main id="como-llegar" class="llegar-main">
+    <section class="llegar-hero section" aria-labelledby="llegar-title">
+      <div class="llegar-decor" aria-hidden="true">
+        <span class="llegar-decor-mountain llegar-decor-mountain--left"></span>
+        <span class="llegar-decor-mountain llegar-decor-mountain--right"></span>
+        <span class="llegar-decor-circle llegar-decor-circle--one"></span>
+        <span class="llegar-decor-circle llegar-decor-circle--two"></span>
+        <i class="fa-solid fa-star llegar-decor-icon llegar-decor-icon--star"></i>
+        <i class="fa-solid fa-crown llegar-decor-icon llegar-decor-icon--crown"></i>
+        <i class="fa-solid fa-music llegar-decor-icon llegar-decor-icon--music"></i>
+      </div>
+      <div class="container">
+        <header class="section-header reveal">
+          <h1 id="llegar-title" class="section-title">Cómo llegar a Los Tres Reyes</h1>
+          <p class="section-subtitle">Av. el Puerto #609, Puno. 9 de enero de 2027 a las 6:00 PM.</p>
+        </header>
+
+        <div id="countdown" class="countdown-card reveal" aria-live="polite"></div>
+
+        <div class="llegar-grid">
+          <div class="llegar-map-wrap reveal">
+            <iframe
+              class="llegar-map"
+              title="Mapa de Los Tres Reyes"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1141.14968595665!2d-70.0204155426145!3d-15.837943169404818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915d690019fb45c7%3A0x43353a302618ad8d!2sLocal%20%22Los%20Tres%20Reyes%22!5e0!3m2!1ses!2spe!4v1797472683205!5m2!1ses!2spe"
+              width="600"
+              height="450"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+            ></iframe>
+          </div>
+        </div>
+        <div class="llegar-actions reveal">
+          <a class="btn btn-primary btn-lg" href="https://www.google.com/maps?q=Local+Los+Tres+Reyes,+Av.+el+Puerto+609,+Puno,+Peru" target="_blank" rel="noopener">
+            <i class="fa-solid fa-map-location-dot" aria-hidden="true"></i>
+            <span>Abrir en Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer-container" class="site-footer"></footer>
+  <script type="module" src="js/llegar.js"></script>
+</body>
+</html>

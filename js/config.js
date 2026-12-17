@@ -9,8 +9,8 @@
 export const CONFIG = {
   // Identidad visual y logotipo oficial (no alterar proporciones ni colores)
   logo: {
-    principal: "assets/img/logo-evento.png",
-    alternativo: "assets/img/logo-cuadrado.jpg",
+    principal: "assets/img/logo-evento.svg",
+    alternativo: "assets/img/logo-cuadrado.svg",
     alt: "Logotipo oficial de Los Andes"
   },
 

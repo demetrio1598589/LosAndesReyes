@@ -24,6 +24,9 @@ function createFooterWatermarks() {
 export function renderFooter(container) {
   if (!container) return;
 
+  const isDirectionsPage = /llegar\.html$/i.test(window.location.pathname);
+  const homeUrl = isDirectionsPage ? "index.html" : "";
+
   // Barra superior segmentada en los 4 colores oficiales
   const colorBar = createEl("div", {
     className: "footer-color-bar",
@@ -45,7 +48,7 @@ export function renderFooter(container) {
   const logoLink = createEl("a", {
     className: "footer-logo-link",
     attrs: {
-      href: "#inicio",
+      href: `${homeUrl}#inicio`,
       "aria-label": `${EVENTO.nombre} — volver al inicio`
     }
   });
@@ -76,6 +79,7 @@ export function renderFooter(container) {
   logoBox.appendChild(logoImg);
   logoLink.appendChild(logoBox);
   logoLink.addEventListener("click", (event) => {
+    if (isDirectionsPage) return;
     event.preventDefault();
     scrollToSection("inicio");
   });
@@ -148,13 +152,14 @@ export function renderFooter(container) {
   footerLinks.forEach((item) => {
     const link = createEl("a", {
       className: "footer-link",
-      attrs: { href: `#${item.id}` },
+      attrs: { href: `${homeUrl}#${item.id}` },
       children: [
         createIcon("fa-solid fa-chevron-right", "footer-link-chevron"),
         createEl("span", { text: item.etiqueta })
       ]
     });
     link.addEventListener("click", (event) => {
+      if (isDirectionsPage) return;
       event.preventDefault();
       scrollToSection(item.id);
     });
@@ -276,7 +281,13 @@ export function renderFooter(container) {
       createEl("span", { text: TEXTOS.footer.volverArriba })
     ]
   });
-  backTopBtn.addEventListener("click", () => scrollToSection("inicio"));
+  backTopBtn.addEventListener("click", () => {
+    if (isDirectionsPage) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    scrollToSection("inicio");
+  });
 
   const bottomBar = createEl("div", {
     className: "footer-bottom",

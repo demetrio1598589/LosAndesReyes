@@ -472,10 +472,207 @@
   aspect-ratio: 16 / 11;
 }
 
-.ubicacion-img {
+.ubicacion-map {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  border: 0;
+}
+
+.llegar-main {
+  padding-top: 5.5rem;
+}
+
+body.llegar-page {
+  background: var(--color-celeste);
+}
+
+body.llegar-page .llegar-hero {
+  background: var(--color-celeste);
+  position: relative;
+  overflow: hidden;
+}
+
+.llegar-decor {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.llegar-hero > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.llegar-decor-mountain {
+  position: absolute;
+  bottom: -1px;
+  width: 320px;
+  height: 220px;
+  background: rgba(255, 255, 255, 0.14);
+  clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.llegar-decor-mountain::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 92px;
+  height: 76px;
+  background: rgba(255, 255, 255, 0.78);
+  clip-path: polygon(50% 0, 100% 100%, 70% 78%, 53% 100%, 35% 78%, 0 100%);
+  transform: translateX(-50%);
+}
+
+.llegar-decor-mountain--left {
+  left: -95px;
+}
+
+.llegar-decor-mountain--right {
+  right: -110px;
+  width: 390px;
+  height: 270px;
+  opacity: 0.82;
+}
+
+.llegar-decor-circle {
+  position: absolute;
+  border: 2px solid rgba(255, 255, 255, 0.24);
+  border-radius: 50%;
+}
+
+.llegar-decor-circle--one {
+  width: 210px;
+  height: 210px;
+  right: 8%;
+  top: 12%;
+}
+
+.llegar-decor-circle--two {
+  width: 90px;
+  height: 90px;
+  left: 6%;
+  top: 28%;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.llegar-decor-icon {
+  position: absolute;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.llegar-decor-icon--star {
+  top: 21%;
+  left: 14%;
+  font-size: 1.25rem;
+  transform: rotate(-12deg);
+}
+
+.llegar-decor-icon--crown {
+  top: 14%;
+  right: 19%;
+  font-size: 1.75rem;
+  transform: rotate(8deg);
+}
+
+.llegar-decor-icon--music {
+  bottom: 18%;
+  left: 28%;
+  font-size: 1.5rem;
+  transform: rotate(-8deg);
+}
+
+body.llegar-page .site-header {
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom-color: var(--color-borde);
+  box-shadow: var(--shadow-sm);
+}
+
+.llegar-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: stretch;
+}
+
+.llegar-map-wrap {
+  min-height: 360px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.llegar-map {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+}
+
+.countdown-card {
+  margin: 0 auto 1.75rem;
+  max-width: 760px;
+  border-radius: var(--radius-card);
+  background: var(--color-blanco);
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--shadow-md);
+  padding: 1.25rem;
+  text-align: center;
+}
+
+.countdown-title,
+.countdown-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+  color: var(--color-azul-oscuro);
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.countdown-unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.8rem 0.25rem;
+  border-radius: 14px;
+  background: var(--color-celeste-claro);
+}
+
+.countdown-value {
+  font-family: var(--font-titulos);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--color-azul-oscuro);
+}
+
+.countdown-label {
+  font-size: 0.72rem;
+  color: var(--color-texto-secundario);
+}
+
+.countdown-card--ended {
+  background: var(--color-rosa-pastel);
+}
+
+.countdown-card--ended .countdown-state {
+  margin: 0.25rem;
+  font-size: 1.35rem;
+  color: var(--color-azul-oscuro);
+}
+
+.llegar-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.25rem;
 }
 
 .ubicacion-card {
@@ -964,6 +1161,15 @@
 
 .footer-social-link[data-brand="tiktok"]:hover,
 .footer-social-link[data-brand="tiktok"]:focus-visible {
+  background: #010101;
+  border-color: #25F4EE;
+  box-shadow:
+    -3px 0 12px rgba(37, 244, 238, 0.55),
+    3px 0 12px rgba(254, 44, 85, 0.55);
+}
+
+.footer-social-link[data-brand="x"]:hover,
+.footer-social-link[data-brand="x"]:focus-visible {
   background: #010101;
   border-color: #25F4EE;
   box-shadow:

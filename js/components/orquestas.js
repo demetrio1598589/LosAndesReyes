@@ -56,7 +56,9 @@ export function renderOrquestas(container) {
   }
 
   // Grid dinámico sin límite artificial de orquestas
-  const grid = createEl("div", { className: "orquestas-grid" });
+  const grid = createEl("div", {
+    className: `orquestas-grid${ORQUESTAS.length <= 2 ? " orquestas-grid--compact" : ""}`
+  });
 
   ORQUESTAS.forEach((orquesta, idx) => {
     const card = createEl("article", {
